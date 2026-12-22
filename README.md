@@ -61,10 +61,6 @@ The report covers where the models came from, how their benchmark scores are pro
 - **Anecdotal / platform-specific:** GitHub issues and Google AI Developers Forum threads. These are labelled as user reports in the text and are not treated as population estimates.
 - **Not used:** internal Google data or unpublished proprietary measurements. Every non-obvious number is linked to a public source with its caveats.
 
-## Tags / темы
-
-`gemini` · `gemini-4` · `google-deepmind` · `llm` · `ai-evaluation` · `benchmarks` · `ai-research` · `coding-agents` · `context-window` · `model-cards`
-
 ## Independence and corrections
 
 This repository is independent research and is not affiliated with or endorsed by Google. The repository name reflects the author's stance; the report itself aims to be evidence-based and includes Google's position and contradictory evidence.
