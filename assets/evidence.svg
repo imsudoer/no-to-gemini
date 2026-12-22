@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="title desc">
+  <title id="title">Selected evidence behind the Gemini 4 report</title>
+  <desc id="desc">Four data points: 7 times as many steps as GPT-6 Astra in Kernel.dev trace analysis; 63 of 76 coding tests passed by Carbon vs 76 of 76 for three rivals in Quantslant tests; Antigravity auto-compaction hard-clamped at 256K tokens on 1M models; 22 blocker vulnerabilities in SonarSource evaluation of Argon Java output.</desc>
+  <rect width="1200" height="370" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="368" rx="17" fill="none" stroke="#334155"/>
+
+  <text x="50" y="48" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700">Selected evidence behind the report</text>
+  <text x="50" y="74" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14">Independent evaluations, public issue reports and Google's own cards. Details and caveats in the full reports.</text>
+
+  <!-- Card 1 -->
+  <rect x="40" y="102" width="265" height="205" rx="12" fill="#111c31" stroke="#f59e0b"/>
+  <text x="60" y="157" fill="#fbbf24" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700">7×</text>
+  <text x="60" y="187" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">steps vs GPT-6 Astra</text>
+  <text x="60" y="216" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Kernel.dev trace analysis</text>
+  <text x="60" y="234" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">of Carbon on private bug-fix</text>
+  <text x="60" y="252" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">tasks; ~half of steps were</text>
+  <text x="60" y="270" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">work not requested.</text>
+
+  <!-- Card 2 -->
+  <rect x="325" y="102" width="265" height="205" rx="12" fill="#111c31" stroke="#fb7185"/>
+  <text x="345" y="157" fill="#fda4af" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="700">63/76</text>
+  <text x="345" y="187" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">coding tests passed</text>
+  <text x="345" y="216" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Quantslant, Carbon medium:</text>
+  <text x="345" y="234" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">six coding tasks. Argon, Fable</text>
+  <text x="345" y="252" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">5.2 and GPT-6.1 Sol all passed</text>
+  <text x="345" y="270" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">76/76 on the same tasks.</text>
+
+  <!-- Card 3 -->
+  <rect x="610" y="102" width="265" height="205" rx="12" fill="#111c31" stroke="#2dd4bf"/>
+  <text x="630" y="157" fill="#5eead4" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700">256K</text>
+  <text x="630" y="187" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">auto-compaction cap</text>
+  <text x="630" y="216" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Antigravity CLI clamps 1M</text>
+  <text x="630" y="234" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">models at 256,000 tokens by</text>
+  <text x="630" y="252" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">default (issue #1432); summaries</text>
+  <text x="630" y="270" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">replace history around 15–17K.</text>
+
+  <!-- Card 4 -->
+  <rect x="895" y="102" width="265" height="205" rx="12" fill="#111c31" stroke="#38bdf8"/>
+  <text x="915" y="157" fill="#7dd3fc" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700">22</text>
+  <text x="915" y="187" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">blocker vulnerabilities</text>
+  <text x="915" y="216" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">SonarSource Java evaluation</text>
+  <text x="915" y="234" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">of Argon: 85.66% functional</text>
+  <text x="915" y="252" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">pass rate can coexist with</text>
+  <text x="915" y="270" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">severe security findings.</text>
+
+  <text x="50" y="345" fill="#64748b" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Every figure has a source and a methodology caveat in REPORT.en.md / REPORT.ru.md</text>
+</svg>
